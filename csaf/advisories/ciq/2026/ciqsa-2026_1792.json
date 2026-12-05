@@ -20,7 +20,7 @@
       },
       {
         "category": "description",
-        "text": "This advisory aggregates security fixes for the nginx SRPM in CIQ LTS 9.6. It addresses 5 CVEs: CVE-2026-56434, CVE-2026-48142, CVE-2026-28753, CVE-2026-42934, CVE-2026-40701.",
+        "text": "This advisory aggregates security fixes for the nginx SRPM in CIQ LTS 9.6. It addresses 5 CVEs: CVE-2026-48142, CVE-2026-42934, CVE-2026-56434, CVE-2026-28753, CVE-2026-40701.",
         "title": "Description"
       },
       {
@@ -43,23 +43,23 @@
       },
       {
         "category": "external",
-        "summary": "VEX document for CVE-2026-56434",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-56434.json"
-      },
-      {
-        "category": "external",
         "summary": "VEX document for CVE-2026-48142",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-48142.json"
       },
       {
         "category": "external",
-        "summary": "VEX document for CVE-2026-28753",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-28753.json"
+        "summary": "VEX document for CVE-2026-42934",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-42934.json"
       },
       {
         "category": "external",
-        "summary": "VEX document for CVE-2026-42934",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-42934.json"
+        "summary": "VEX document for CVE-2026-56434",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-56434.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-28753",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-28753.json"
       },
       {
         "category": "external",
@@ -74,9 +74,9 @@
     ],
     "title": "nginx security update for CIQ LTS 9.6",
     "tracking": {
-      "current_release_date": "2026-11-14T07:12:11.737061+00:00",
+      "current_release_date": "2026-12-05T07:01:47.391914+00:00",
       "generator": {
-        "date": "2026-11-14T07:12:11.737061+00:00",
+        "date": "2026-12-05T07:01:47.391914+00:00",
         "engine": {
           "name": "CIQ Errata Management CSAF Generator",
           "version": "2.0.3"
@@ -89,10 +89,15 @@
           "date": "2026-11-14T07:12:11.737061+00:00",
           "number": "1.0.0",
           "summary": "Initial release - 5 CVEs fixed"
+        },
+        {
+          "date": "2026-12-05T07:01:47.402580+00:00",
+          "number": "1.0.1",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   },
   "product_tree": {
@@ -504,107 +509,6 @@
   },
   "vulnerabilities": [
     {
-      "cve": "CVE-2026-56434",
-      "cwe": {
-        "id": "CWE-125",
-        "name": "Out-of-bounds Read"
-      },
-      "notes": [
-        {
-          "category": "description",
-          "text": "Security vulnerability CVE-2026-56434",
-          "title": "Vulnerability Description"
-        }
-      ],
-      "product_status": {
-        "fixed": [
-          "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-          "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-          "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
-        ]
-      },
-      "remediations": [
-        {
-          "category": "vendor_fix",
-          "details": "Update nginx to the latest version from CIQ repositories",
-          "product_ids": [
-            "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
-          ],
-          "url": "https://github.com/ctrliq/advisories"
-        }
-      ],
-      "scores": [
-        {
-          "cvss_v3": {
-            "attackComplexity": "HIGH",
-            "attackVector": "NETWORK",
-            "availabilityImpact": "HIGH",
-            "baseScore": 6.5,
-            "baseSeverity": "MEDIUM",
-            "confidentialityImpact": "NONE",
-            "integrityImpact": "LOW",
-            "privilegesRequired": "NONE",
-            "scope": "UNCHANGED",
-            "userInteraction": "NONE",
-            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H",
-            "version": "3.1"
-          },
-          "products": [
-            "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
-          ]
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-48142",
       "cwe": {
         "id": "CWE-125",
@@ -706,107 +610,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-28753",
-      "cwe": {
-        "id": "CWE-93",
-        "name": "Improper Neutralization of CRLF Sequences ('CRLF Injection')"
-      },
-      "notes": [
-        {
-          "category": "description",
-          "text": "Security vulnerability CVE-2026-28753",
-          "title": "Vulnerability Description"
-        }
-      ],
-      "product_status": {
-        "fixed": [
-          "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-          "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-          "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-          "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-          "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
-        ]
-      },
-      "remediations": [
-        {
-          "category": "vendor_fix",
-          "details": "Update nginx to the latest version from CIQ repositories",
-          "product_ids": [
-            "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
-          ],
-          "url": "https://github.com/ctrliq/advisories"
-        }
-      ],
-      "scores": [
-        {
-          "cvss_v3": {
-            "attackComplexity": "HIGH",
-            "attackVector": "NETWORK",
-            "availabilityImpact": "NONE",
-            "baseScore": 3.7,
-            "baseSeverity": "LOW",
-            "confidentialityImpact": "NONE",
-            "integrityImpact": "LOW",
-            "privilegesRequired": "NONE",
-            "scope": "UNCHANGED",
-            "userInteraction": "NONE",
-            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
-            "version": "3.1"
-          },
-          "products": [
-            "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
-            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
-            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
-            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
-          ]
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-42934",
       "cwe": {
         "id": "CWE-126",
@@ -882,6 +685,208 @@
             "scope": "UNCHANGED",
             "userInteraction": "NONE",
             "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-56434",
+      "cwe": {
+        "id": "CWE-125",
+        "name": "Out-of-bounds Read"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-56434",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+          "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+          "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update nginx to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-28753",
+      "cwe": {
+        "id": "CWE-93",
+        "name": "Improper Neutralization of CRLF Sequences ('CRLF Injection')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-28753",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+          "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+          "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+          "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+          "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update nginx to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:nginx-all-modules-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-filesystem-2:1.20.1-22.7.el9_6_ciq.3.noarch",
+            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-mail-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-mod-stream-2:1.20.1-22.7.el9_6_ciq.3.x86_64",
+            "lts-9.6:nginx-core-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-devel-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-image-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-perl-2:1.20.1-22.7.el9_6_ciq.3.aarch64",
+            "lts-9.6:nginx-mod-http-xslt-filter-2:1.20.1-22.7.el9_6_ciq.3.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 3.7,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
             "version": "3.1"
           },
           "products": [
