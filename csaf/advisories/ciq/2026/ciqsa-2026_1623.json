@@ -20,7 +20,7 @@
       },
       {
         "category": "description",
-        "text": "This advisory aggregates security fixes for the gdk-pixbuf2 SRPM in CIQ LTS 9.2. It addresses 3 CVEs: CVE-2021-44648, CVE-2021-46829, CVE-2011-2485.",
+        "text": "This advisory aggregates security fixes for the gdk-pixbuf2 SRPM in CIQ LTS 9.2. It addresses 3 CVEs: CVE-2011-2485, CVE-2021-44648, CVE-2021-46829.",
         "title": "Description"
       },
       {
@@ -43,6 +43,11 @@
       },
       {
         "category": "external",
+        "summary": "VEX document for CVE-2011-2485",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2011/cve-2011-2485.json"
+      },
+      {
+        "category": "external",
         "summary": "VEX document for CVE-2021-44648",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2021/cve-2021-44648.json"
       },
@@ -52,11 +57,6 @@
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2021/cve-2021-46829.json"
       },
       {
-        "category": "external",
-        "summary": "VEX document for CVE-2011-2485",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2011/cve-2011-2485.json"
-      },
-      {
         "category": "self",
         "summary": "Canonical URL for this CSAF document",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2026/ciqsa-2026_1623.json"
@@ -64,9 +64,9 @@
     ],
     "title": "gdk-pixbuf2 security update for CIQ LTS 9.2",
     "tracking": {
-      "current_release_date": "2026-10-11T13:47:24.395529+00:00",
+      "current_release_date": "2026-12-08T07:05:47.383946+00:00",
       "generator": {
-        "date": "2026-10-11T13:47:24.395529+00:00",
+        "date": "2026-12-08T07:05:47.383946+00:00",
         "engine": {
           "name": "CIQ Errata Management CSAF Generator",
           "version": "2.0.3"
@@ -79,10 +79,15 @@
           "date": "2026-10-11T13:47:24.395529+00:00",
           "number": "1.0.0",
           "summary": "Initial release - 3 CVEs fixed"
+        },
+        {
+          "date": "2026-12-08T07:05:47.392437+00:00",
+          "number": "1.0.1",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   },
   "product_tree": {
@@ -314,6 +319,67 @@
   },
   "vulnerabilities": [
     {
+      "cve": "CVE-2011-2485",
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2011-2485",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.i686",
+          "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.x86_64",
+          "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.x86_64",
+          "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.i686",
+          "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.x86_64",
+          "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.i686",
+          "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.aarch64",
+          "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.aarch64",
+          "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gdk-pixbuf2 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.i686",
+            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.x86_64",
+            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.x86_64",
+            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.i686",
+            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.x86_64",
+            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.i686",
+            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.aarch64",
+            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.aarch64",
+            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v2": {
+            "baseScore": 4.3,
+            "vectorString": "AV:N/AC:M/Au:N/C:N/I:N/A:P",
+            "version": "2.0"
+          },
+          "products": [
+            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.i686",
+            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.x86_64",
+            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.x86_64",
+            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.i686",
+            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.x86_64",
+            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.i686",
+            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.aarch64",
+            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.aarch64",
+            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2021-44648",
       "cwe": {
         "id": "CWE-125",
@@ -446,67 +512,6 @@
             "userInteraction": "REQUIRED",
             "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
             "version": "3.1"
-          },
-          "products": [
-            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.i686",
-            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.x86_64",
-            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.x86_64",
-            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.i686",
-            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.x86_64",
-            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.i686",
-            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.aarch64",
-            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.aarch64",
-            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.aarch64"
-          ]
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2011-2485",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Security vulnerability CVE-2011-2485",
-          "title": "Vulnerability Description"
-        }
-      ],
-      "product_status": {
-        "fixed": [
-          "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.i686",
-          "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.x86_64",
-          "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.x86_64",
-          "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.i686",
-          "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.x86_64",
-          "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.i686",
-          "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.aarch64",
-          "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.aarch64",
-          "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.aarch64"
-        ]
-      },
-      "remediations": [
-        {
-          "category": "vendor_fix",
-          "details": "Update gdk-pixbuf2 to the latest version from CIQ repositories",
-          "product_ids": [
-            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.i686",
-            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.x86_64",
-            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.x86_64",
-            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.i686",
-            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.x86_64",
-            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.i686",
-            "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.aarch64",
-            "lts-9.2:gdk-pixbuf2-devel-0:2.42.6-3.1.el9_2_ciq.aarch64",
-            "lts-9.2:gdk-pixbuf2-modules-0:2.42.6-3.1.el9_2_ciq.aarch64"
-          ],
-          "url": "https://github.com/ctrliq/advisories"
-        }
-      ],
-      "scores": [
-        {
-          "cvss_v2": {
-            "baseScore": 4.3,
-            "vectorString": "AV:N/AC:M/Au:N/C:N/I:N/A:P",
-            "version": "2.0"
           },
           "products": [
             "lts-9.2:gdk-pixbuf2-0:2.42.6-3.1.el9_2_ciq.i686",
