@@ -1,0 +1,1572 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "High"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Copyright (c) CIQ, Inc. Advisory content is derived from Red Hat advisories (https://access.redhat.com/errata/), (C) Red Hat, Inc., used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); modified by CIQ.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "notes": [
+      {
+        "category": "summary",
+        "text": "CIQ security update for libvirt",
+        "title": "Summary"
+      },
+      {
+        "category": "description",
+        "text": "This advisory aggregates security fixes for the libvirt SRPM in CIQ LTS 9.2. It addresses 2 CVEs: CVE-2026-63622, CVE-2026-18917.",
+        "title": "Description"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to the original copyright holder(s) and provide a link to the original.",
+        "title": "Terms of Use"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "issuing_authority": "Ctrl IQ, Inc Security Team",
+      "name": "Ctrl IQ, Inc",
+      "namespace": "https://www.ciq.com"
+    },
+    "references": [
+      {
+        "category": "external",
+        "summary": "CIQ Security Advisories",
+        "url": "https://github.com/ctrliq/advisories"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-63622",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-63622.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-18917",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-18917.json"
+      },
+      {
+        "category": "self",
+        "summary": "Canonical URL for this CSAF document",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2026/ciqsa-2026_2032.json"
+      }
+    ],
+    "title": "libvirt security update for CIQ LTS 9.2",
+    "tracking": {
+      "current_release_date": "2026-12-09T07:06:15.900139+00:00",
+      "generator": {
+        "date": "2026-12-09T07:06:15.900139+00:00",
+        "engine": {
+          "name": "CIQ Errata Management CSAF Generator",
+          "version": "2.0.3"
+        }
+      },
+      "id": "CIQSA-2026:2032",
+      "initial_release_date": "2026-12-09T07:06:15.900139+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-09T07:06:15.900139+00:00",
+          "number": "1.0.0",
+          "summary": "Initial release - 2 CVEs fixed"
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "CIQ LTS 9.2",
+                "product": {
+                  "name": "CIQ LTS 9.2",
+                  "product_id": "lts-9.2",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:9.2:*:*:*:*:*:*:lts"
+                  }
+                }
+              }
+            ],
+            "category": "product_family",
+            "name": "CIQ LTS"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-client@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-client-qemu@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-config-network@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-config-nwfilter@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-interface@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-network@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-nodedev@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-nwfilter@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-qemu@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-secret@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-core@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-disk@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-iscsi@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-logical@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-mpath@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-rbd@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-scsi@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-kvm@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-devel@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-docs@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-libs@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-lock-sanlock@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                "product": {
+                  "name": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_id": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-nss@9.0.0-10.3.1.el9_2_ciq?arch=aarch64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-client@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-client-qemu@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-config-network@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-config-nwfilter@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-interface@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-network@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-nodedev@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-nwfilter@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-qemu@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-secret@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-core@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-disk@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-iscsi@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-logical@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-mpath@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-rbd@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-driver-storage-scsi@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-daemon-kvm@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-devel@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-docs@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-libs@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-lock-sanlock@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                "product": {
+                  "name": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_id": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libvirt-nss@9.0.0-10.3.1.el9_2_ciq?arch=x86_64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "x86_64"
+          }
+        ],
+        "category": "vendor",
+        "name": "CIQ"
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64"
+        },
+        "product_reference": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64 as a component of CIQ LTS 9.2",
+          "product_id": "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        },
+        "product_reference": "libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.2"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-63622",
+      "cwe": {
+        "id": "CWE-59",
+        "name": "Improper Link Resolution Before File Access ('Link Following')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-63622",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update libvirt to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-18917",
+      "cwe": {
+        "id": "CWE-190",
+        "name": "Integer Overflow or Wraparound"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-18917",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+          "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+          "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update libvirt to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.x86_64",
+            "lts-9.2:libvirt-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-client-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-client-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-config-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-config-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-interface-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-network-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-nodedev-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-nwfilter-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-qemu-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-secret-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-core-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-disk-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-iscsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-logical-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-mpath-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-rbd-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-driver-storage-scsi-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-daemon-kvm-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-devel-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-docs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-libs-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-lock-sanlock-0:9.0.0-10.3.1.el9_2_ciq.aarch64",
+            "lts-9.2:libvirt-nss-0:9.0.0-10.3.1.el9_2_ciq.aarch64"
+          ]
+        }
+      ]
+    }
+  ]
+}
