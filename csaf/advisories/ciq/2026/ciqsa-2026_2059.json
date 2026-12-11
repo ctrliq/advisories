@@ -1,0 +1,2538 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "Critical"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Copyright (c) CIQ, Inc. Advisory content is derived from Red Hat advisories (https://access.redhat.com/errata/), (C) Red Hat, Inc., used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); modified by CIQ.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "notes": [
+      {
+        "category": "summary",
+        "text": "CIQ security update for httpd",
+        "title": "Summary"
+      },
+      {
+        "category": "description",
+        "text": "This advisory aggregates security fixes for the httpd SRPM in CIQ LTS 10.2. It addresses 18 CVEs: CVE-2026-106165, CVE-2026-128881, CVE-2026-121991, CVE-2026-140065, CVE-2026-79768, and 13 more.",
+        "title": "Description"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to the original copyright holder(s) and provide a link to the original.",
+        "title": "Terms of Use"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "issuing_authority": "Ctrl IQ, Inc Security Team",
+      "name": "Ctrl IQ, Inc",
+      "namespace": "https://www.ciq.com"
+    },
+    "references": [
+      {
+        "category": "external",
+        "summary": "CIQ Security Advisories",
+        "url": "https://github.com/ctrliq/advisories"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-106165",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-106165.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-128881",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-128881.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-121991",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-121991.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-140065",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-140065.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-79768",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-79768.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-33523",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-33523.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-58415",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-58415.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-135118",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-135118.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-136280",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-136280.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-42356",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-42356.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2024-43204",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2024/cve-2024-43204.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-130807",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-130807.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-59797",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-59797.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-29170",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-29170.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-137827",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-137827.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-42528",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-42528.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-130902",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-130902.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-47360",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-47360.json"
+      },
+      {
+        "category": "self",
+        "summary": "Canonical URL for this CSAF document",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2026/ciqsa-2026_2059.json"
+      }
+    ],
+    "title": "httpd security update for CIQ LTS 10.2",
+    "tracking": {
+      "current_release_date": "2026-12-11T07:06:08.883720+00:00",
+      "generator": {
+        "date": "2026-12-11T07:06:08.883720+00:00",
+        "engine": {
+          "name": "CIQ Errata Management CSAF Generator",
+          "version": "2.0.3"
+        }
+      },
+      "id": "CIQSA-2026:2059",
+      "initial_release_date": "2026-12-11T07:06:08.883720+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-11T07:06:08.883720+00:00",
+          "number": "1.0.0",
+          "summary": "Initial release - 18 CVEs fixed"
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "CIQ LTS 10.2",
+                "product": {
+                  "name": "CIQ LTS 10.2",
+                  "product_id": "lts-10.2",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:10.2:*:*:*:*:*:*:lts"
+                  }
+                }
+              }
+            ],
+            "category": "product_family",
+            "name": "CIQ LTS"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd@2.4.63-13.1.el10_2_ciq.8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd-core@2.4.63-13.1.el10_2_ciq.8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd-devel@2.4.63-13.1.el10_2_ciq.8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_proxy_html@2.4.63-13.1.el10_2_ciq.8?arch=aarch64&epoch=1"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_session@2.4.63-13.1.el10_2_ciq.8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_ssl@2.4.63-13.1.el10_2_ciq.8?arch=aarch64&epoch=1"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_ldap@2.4.63-13.1.el10_2_ciq.8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_lua@2.4.63-13.1.el10_2_ciq.8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                "product": {
+                  "name": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_id": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd-tools@2.4.63-13.1.el10_2_ciq.8?arch=aarch64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+                "product": {
+                  "name": "httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+                  "product_id": "httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd-filesystem@2.4.63-13.1.el10_2_ciq.8?arch=noarch"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+                "product": {
+                  "name": "httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+                  "product_id": "httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd-manual@2.4.63-13.1.el10_2_ciq.8?arch=noarch"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "noarch"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd@2.4.63-13.1.el10_2_ciq.8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd-core@2.4.63-13.1.el10_2_ciq.8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_session@2.4.63-13.1.el10_2_ciq.8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_ssl@2.4.63-13.1.el10_2_ciq.8?arch=x86_64&epoch=1"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd-devel@2.4.63-13.1.el10_2_ciq.8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/httpd-tools@2.4.63-13.1.el10_2_ciq.8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_ldap@2.4.63-13.1.el10_2_ciq.8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_lua@2.4.63-13.1.el10_2_ciq.8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                "product": {
+                  "name": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_id": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/mod_proxy_html@2.4.63-13.1.el10_2_ciq.8?arch=x86_64&epoch=1"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "x86_64"
+          }
+        ],
+        "category": "vendor",
+        "name": "CIQ"
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch"
+        },
+        "product_reference": "httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch"
+        },
+        "product_reference": "httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64"
+        },
+        "product_reference": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        },
+        "product_reference": "mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-106165",
+      "cwe": {
+        "id": "CWE-820",
+        "name": "Missing Synchronization"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-106165",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 5.9,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-128881",
+      "cwe": {
+        "id": "CWE-366",
+        "name": "Race Condition within a Thread"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-128881",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 5.9,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-121991",
+      "cwe": {
+        "id": "CWE-416",
+        "name": "Use After Free"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-121991",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 7.4,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140065",
+      "cwe": {
+        "id": "CWE-295",
+        "name": "Improper Certificate Validation"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-140065",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 3.1,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-79768",
+      "cwe": {
+        "id": "CWE-41",
+        "name": "Improper Resolution of Path Equivalence"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-79768",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-33523",
+      "cwe": {
+        "id": "CWE-93",
+        "name": "Improper Neutralization of CRLF Sequences ('CRLF Injection')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-33523",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-58415",
+      "cwe": {
+        "id": "CWE-552",
+        "name": "Files or Directories Accessible to External Parties"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-58415",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-135118",
+      "cwe": {
+        "id": "CWE-863",
+        "name": "Incorrect Authorization"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-135118",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 3.7,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-136280",
+      "cwe": {
+        "id": "CWE-416",
+        "name": "Use After Free"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-136280",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 5.9,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42356",
+      "cwe": {
+        "id": "CWE-430",
+        "name": "Deployment of Wrong Handler"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-42356",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 3.7,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-43204",
+      "cwe": {
+        "id": "CWE-918",
+        "name": "Server-Side Request Forgery (SSRF)"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2024-43204",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 5.4,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "CHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-130807",
+      "cwe": {
+        "id": "CWE-416",
+        "name": "Use After Free"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-130807",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-59797",
+      "cwe": {
+        "id": "CWE-269",
+        "name": "Improper Privilege Management"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-59797",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "NONE",
+            "baseScore": 5.5,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-29170",
+      "cwe": {
+        "id": "CWE-79",
+        "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-29170",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 5.4,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "REQUIRED",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-137827",
+      "cwe": {
+        "id": "CWE-820",
+        "name": "Missing Synchronization"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-137827",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42528",
+      "cwe": {
+        "id": "CWE-131",
+        "name": "Incorrect Calculation of Buffer Size"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-42528",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "LOW",
+            "baseScore": 4.3,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-130902",
+      "cwe": {
+        "id": "CWE-363",
+        "name": "Race Condition Enabling Link Following"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-130902",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "NONE",
+            "baseScore": 2.5,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-47360",
+      "cwe": {
+        "id": "CWE-212",
+        "name": "Improper Removal of Sensitive Information Before Storage or Transfer"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-47360",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+          "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+          "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update httpd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 3.7,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:httpd-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-core-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-filesystem-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-manual-0:2.4.63-13.1.el10_2_ciq.8.noarch",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.aarch64",
+            "lts-10.2:mod_session-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ssl-1:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-devel-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:httpd-tools-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_ldap-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_lua-0:2.4.63-13.1.el10_2_ciq.8.x86_64",
+            "lts-10.2:mod_proxy_html-1:2.4.63-13.1.el10_2_ciq.8.x86_64"
+          ]
+        }
+      ]
+    }
+  ]
+}
