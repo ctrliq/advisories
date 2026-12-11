@@ -20,7 +20,7 @@
       },
       {
         "category": "description",
-        "text": "This advisory aggregates security fixes for the nghttp2 SRPM in CIQ LTS 9.2. It addresses 6 CVEs: CVE-2023-44487, CVE-2024-27316, CVE-2018-1000168, CVE-2016-1544, CVE-2024-28182, and 1 more.",
+        "text": "This advisory aggregates security fixes for the nghttp2 SRPM in CIQ LTS 9.2. It addresses 6 CVEs: CVE-2023-44487, CVE-2024-27316, CVE-2018-1000168, CVE-2015-8659, CVE-2016-1544, and 1 more.",
         "title": "Description"
       },
       {
@@ -58,6 +58,11 @@
       },
       {
         "category": "external",
+        "summary": "VEX document for CVE-2015-8659",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2015/cve-2015-8659.json"
+      },
+      {
+        "category": "external",
         "summary": "VEX document for CVE-2016-1544",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2016/cve-2016-1544.json"
       },
@@ -67,11 +72,6 @@
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2024/cve-2024-28182.json"
       },
       {
-        "category": "external",
-        "summary": "VEX document for CVE-2015-8659",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2015/cve-2015-8659.json"
-      },
-      {
         "category": "self",
         "summary": "Canonical URL for this CSAF document",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2026/ciqsa-2026_0447.json"
@@ -79,9 +79,9 @@
     ],
     "title": "nghttp2 security update for CIQ LTS 9.2",
     "tracking": {
-      "current_release_date": "2026-10-11T13:38:23.746026+00:00",
+      "current_release_date": "2026-12-11T07:02:31.334424+00:00",
       "generator": {
-        "date": "2026-10-11T13:38:23.746026+00:00",
+        "date": "2026-12-11T07:02:31.334424+00:00",
         "engine": {
           "name": "CIQ Errata Management CSAF Generator",
           "version": "2.0.3"
@@ -99,10 +99,15 @@
           "date": "2026-10-11T13:38:23.755754+00:00",
           "number": "1.0.1",
           "summary": "Update"
+        },
+        {
+          "date": "2026-12-11T07:02:31.347668+00:00",
+          "number": "1.0.2",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   },
   "product_tree": {
@@ -852,6 +857,138 @@
       ]
     },
     {
+      "cve": "CVE-2015-8659",
+      "cwe": {
+        "id": "CWE-119",
+        "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2015-8659",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
+          "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
+          "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
+          "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.i686",
+          "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
+          "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.i686",
+          "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+          "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+          "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+          "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.src",
+          "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+          "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+          "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+          "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+          "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+          "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+          "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+          "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+          "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update nghttp2 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.src",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v2": {
+            "baseScore": 4.3,
+            "vectorString": "AV:N/AC:M/Au:N/C:N/I:N/A:P",
+            "version": "2.0"
+          },
+          "products": [
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.src",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64"
+          ]
+        },
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 10.0,
+            "baseSeverity": "CRITICAL",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "NONE",
+            "scope": "CHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "version": "3.0"
+          },
+          "products": [
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.i686",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.src",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
+            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
+            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2016-1544",
       "cwe": {
         "id": "CWE-20",
@@ -1062,138 +1199,6 @@
             "userInteraction": "NONE",
             "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
             "version": "3.1"
-          },
-          "products": [
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.src",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64"
-          ]
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2015-8659",
-      "cwe": {
-        "id": "CWE-119",
-        "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer"
-      },
-      "notes": [
-        {
-          "category": "description",
-          "text": "Security vulnerability CVE-2015-8659",
-          "title": "Vulnerability Description"
-        }
-      ],
-      "product_status": {
-        "fixed": [
-          "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
-          "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
-          "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
-          "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.i686",
-          "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
-          "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.i686",
-          "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-          "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-          "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-          "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.src",
-          "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-          "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-          "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-          "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-          "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-          "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-          "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-          "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-          "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64"
-        ]
-      },
-      "remediations": [
-        {
-          "category": "vendor_fix",
-          "details": "Update nghttp2 to the latest version from CIQ repositories",
-          "product_ids": [
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.src",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64"
-          ],
-          "url": "https://github.com/ctrliq/advisories"
-        }
-      ],
-      "scores": [
-        {
-          "cvss_v2": {
-            "baseScore": 4.3,
-            "vectorString": "AV:N/AC:M/Au:N/C:N/I:N/A:P",
-            "version": "2.0"
-          },
-          "products": [
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.i686",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.src",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:libnghttp2-devel-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:nghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.x86_64",
-            "lts-9.2:libnghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debugsource-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.aarch64",
-            "lts-9.2:libnghttp2-0:1.43.0-6.el9_2.92ciq_lts.aarch64"
-          ]
-        },
-        {
-          "cvss_v3": {
-            "attackComplexity": "LOW",
-            "attackVector": "NETWORK",
-            "availabilityImpact": "HIGH",
-            "baseScore": 10.0,
-            "baseSeverity": "CRITICAL",
-            "confidentialityImpact": "HIGH",
-            "integrityImpact": "HIGH",
-            "privilegesRequired": "NONE",
-            "scope": "CHANGED",
-            "userInteraction": "NONE",
-            "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-            "version": "3.0"
           },
           "products": [
             "lts-9.2:nghttp2-debuginfo-0:1.43.0-6.el9_2.92ciq_lts.i686",
