@@ -69,12 +69,12 @@
     ],
     "title": "Moderate: python-lxml security update",
     "tracking": {
-      "current_release_date": "2026-09-01T23:38:38.521805+00:00",
+      "current_release_date": "2026-12-13T07:01:49.304411+00:00",
       "generator": {
-        "date": "2026-09-01T23:38:38.521805+00:00",
+        "date": "2026-12-13T07:01:49.304411+00:00",
         "engine": {
           "name": "CIQ Rocky Clone Generator",
-          "version": "1.0.3"
+          "version": "1.1.0"
         }
       },
       "id": "CRLSA-2021:4158",
@@ -89,10 +89,15 @@
           "date": "2026-09-01T23:38:38.525030+00:00",
           "number": "1.0.1",
           "summary": "Update"
+        },
+        {
+          "date": "2026-12-13T07:01:49.321361+00:00",
+          "number": "1.0.2",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   },
   "product_tree": {
@@ -109,6 +114,28 @@
                   "product_id": "rocky-8-appstream",
                   "product_identification_helper": {
                     "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:8:*:*:*:*:*:*:appstream"
+                  }
+                }
+              },
+              {
+                "category": "product_name",
+                "name": "Rocky Linux from CIQ 8 HighAvailability",
+                "product": {
+                  "name": "Rocky Linux from CIQ 8 HighAvailability",
+                  "product_id": "rocky-8-ha",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:8:*:*:*:*:*:*:ha"
+                  }
+                }
+              },
+              {
+                "category": "product_name",
+                "name": "Rocky Linux from CIQ 8 ResilientStorage",
+                "product": {
+                  "name": "Rocky Linux from CIQ 8 ResilientStorage",
+                  "product_id": "rocky-8-rs",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:8:*:*:*:*:*:*:rs"
                   }
                 }
               }
@@ -137,6 +164,17 @@
                   "product_id": "python3-lxml-debuginfo-0:4.2.3-3.el8.aarch64",
                   "product_identification_helper": {
                     "purl": "pkg:rpm/ciq/python3-lxml-debuginfo@4.2.3-3.el8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "python-lxml-debugsource-0:4.2.3-4.el8.aarch64",
+                "product": {
+                  "name": "python-lxml-debugsource-0:4.2.3-4.el8.aarch64",
+                  "product_id": "python-lxml-debugsource-0:4.2.3-4.el8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/python-lxml-debugsource@4.2.3-4.el8?arch=aarch64"
                   }
                 }
               }
@@ -182,6 +220,17 @@
                   "product_id": "python3-lxml-debuginfo-0:4.2.3-3.el8.x86_64",
                   "product_identification_helper": {
                     "purl": "pkg:rpm/ciq/python3-lxml-debuginfo@4.2.3-3.el8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "python-lxml-debugsource-0:4.2.3-4.el8.x86_64",
+                "product": {
+                  "name": "python-lxml-debugsource-0:4.2.3-4.el8.x86_64",
+                  "product_id": "python-lxml-debugsource-0:4.2.3-4.el8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/python-lxml-debugsource@4.2.3-4.el8?arch=x86_64"
                   }
                 }
               }
@@ -239,6 +288,24 @@
         },
         "product_reference": "python-lxml-0:4.2.3-3.el8.src",
         "relates_to_product_reference": "rocky-8-appstream"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "python-lxml-debugsource-0:4.2.3-4.el8.aarch64 as a component of Rocky Linux from CIQ 8 ResilientStorage",
+          "product_id": "rocky-8-rs:python-lxml-debugsource-0:4.2.3-4.el8.aarch64"
+        },
+        "product_reference": "python-lxml-debugsource-0:4.2.3-4.el8.aarch64",
+        "relates_to_product_reference": "rocky-8-rs"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "python-lxml-debugsource-0:4.2.3-4.el8.x86_64 as a component of Rocky Linux from CIQ 8 HighAvailability",
+          "product_id": "rocky-8-ha:python-lxml-debugsource-0:4.2.3-4.el8.x86_64"
+        },
+        "product_reference": "python-lxml-debugsource-0:4.2.3-4.el8.x86_64",
+        "relates_to_product_reference": "rocky-8-ha"
       }
     ]
   },
@@ -262,7 +329,9 @@
           "rocky-8-appstream:python3-lxml-0:4.2.3-3.el8.x86_64",
           "rocky-8-appstream:python3-lxml-debuginfo-0:4.2.3-3.el8.aarch64",
           "rocky-8-appstream:python3-lxml-debuginfo-0:4.2.3-3.el8.x86_64",
-          "rocky-8-appstream:python-lxml-0:4.2.3-3.el8.src"
+          "rocky-8-appstream:python-lxml-0:4.2.3-3.el8.src",
+          "rocky-8-rs:python-lxml-debugsource-0:4.2.3-4.el8.aarch64",
+          "rocky-8-ha:python-lxml-debugsource-0:4.2.3-4.el8.x86_64"
         ]
       },
       "remediations": [
@@ -274,7 +343,9 @@
             "rocky-8-appstream:python3-lxml-0:4.2.3-3.el8.x86_64",
             "rocky-8-appstream:python3-lxml-debuginfo-0:4.2.3-3.el8.aarch64",
             "rocky-8-appstream:python3-lxml-debuginfo-0:4.2.3-3.el8.x86_64",
-            "rocky-8-appstream:python-lxml-0:4.2.3-3.el8.src"
+            "rocky-8-appstream:python-lxml-0:4.2.3-3.el8.src",
+            "rocky-8-rs:python-lxml-debugsource-0:4.2.3-4.el8.aarch64",
+            "rocky-8-ha:python-lxml-debugsource-0:4.2.3-4.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -292,7 +363,9 @@
             "rocky-8-appstream:python3-lxml-0:4.2.3-3.el8.x86_64",
             "rocky-8-appstream:python3-lxml-debuginfo-0:4.2.3-3.el8.aarch64",
             "rocky-8-appstream:python3-lxml-debuginfo-0:4.2.3-3.el8.x86_64",
-            "rocky-8-appstream:python-lxml-0:4.2.3-3.el8.src"
+            "rocky-8-appstream:python-lxml-0:4.2.3-3.el8.src",
+            "rocky-8-rs:python-lxml-debugsource-0:4.2.3-4.el8.aarch64",
+            "rocky-8-ha:python-lxml-debugsource-0:4.2.3-4.el8.x86_64"
           ]
         }
       ]
