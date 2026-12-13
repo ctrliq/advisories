@@ -69,12 +69,12 @@
     ],
     "title": "Important: varnish security update",
     "tracking": {
-      "current_release_date": "2026-09-01T23:40:56.823663+00:00",
+      "current_release_date": "2026-12-13T07:01:44.813401+00:00",
       "generator": {
-        "date": "2026-09-01T23:40:56.823663+00:00",
+        "date": "2026-12-13T07:01:44.813401+00:00",
         "engine": {
           "name": "CIQ Rocky Clone Generator",
-          "version": "1.0.3"
+          "version": "1.1.0"
         }
       },
       "id": "CRLSA-2023:5924",
@@ -89,10 +89,15 @@
           "date": "2026-09-01T23:40:56.827507+00:00",
           "number": "1.0.1",
           "summary": "Update"
+        },
+        {
+          "date": "2026-12-13T07:01:44.830615+00:00",
+          "number": "1.0.2",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   },
   "product_tree": {
@@ -126,6 +131,45 @@
             ],
             "category": "product_family",
             "name": "CIQ Repositories"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "varnish-0:6.6.2-8.el9.aarch64",
+                "product": {
+                  "name": "varnish-0:6.6.2-8.el9.aarch64",
+                  "product_id": "varnish-0:6.6.2-8.el9.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/varnish@6.6.2-8.el9?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "varnish-devel-0:6.6.2-8.el9.aarch64",
+                "product": {
+                  "name": "varnish-devel-0:6.6.2-8.el9.aarch64",
+                  "product_id": "varnish-devel-0:6.6.2-8.el9.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/varnish-devel@6.6.2-8.el9?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "varnish-docs-0:6.6.2-8.el9.aarch64",
+                "product": {
+                  "name": "varnish-docs-0:6.6.2-8.el9.aarch64",
+                  "product_id": "varnish-docs-0:6.6.2-8.el9.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/varnish-docs@6.6.2-8.el9?arch=aarch64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
           },
           {
             "branches": [
@@ -411,6 +455,33 @@
         },
         "product_reference": "varnish-docs-0:6.6.2-3.el9_2.1.x86_64",
         "relates_to_product_reference": "rocky-9-appstream"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "varnish-0:6.6.2-8.el9.aarch64 as a component of Rocky Linux from CIQ 9 AppStream",
+          "product_id": "rocky-9-appstream:varnish-0:6.6.2-8.el9.aarch64"
+        },
+        "product_reference": "varnish-0:6.6.2-8.el9.aarch64",
+        "relates_to_product_reference": "rocky-9-appstream"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "varnish-devel-0:6.6.2-8.el9.aarch64 as a component of Rocky Linux from CIQ 9 CRB",
+          "product_id": "rocky-9-crb:varnish-devel-0:6.6.2-8.el9.aarch64"
+        },
+        "product_reference": "varnish-devel-0:6.6.2-8.el9.aarch64",
+        "relates_to_product_reference": "rocky-9-crb"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "varnish-docs-0:6.6.2-8.el9.aarch64 as a component of Rocky Linux from CIQ 9 AppStream",
+          "product_id": "rocky-9-appstream:varnish-docs-0:6.6.2-8.el9.aarch64"
+        },
+        "product_reference": "varnish-docs-0:6.6.2-8.el9.aarch64",
+        "relates_to_product_reference": "rocky-9-appstream"
       }
     ]
   },
@@ -442,13 +513,16 @@
           "rocky-9-crb:varnish-devel-0:6.6.2-3.el9_2.1.x86_64",
           "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.ppc64le",
           "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.s390x",
-          "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.x86_64"
+          "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.x86_64",
+          "rocky-9-appstream:varnish-0:6.6.2-8.el9.aarch64",
+          "rocky-9-crb:varnish-devel-0:6.6.2-8.el9.aarch64",
+          "rocky-9-appstream:varnish-docs-0:6.6.2-8.el9.aarch64"
         ]
       },
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Update to varnish-0:6.6.2-3.el9_2.1.i686, varnish-0:6.6.2-3.el9_2.1.ppc64le, varnish-0:6.6.2-3.el9_2.1.s390x and 8 more packages",
+          "details": "Update to varnish-0:6.6.2-3.el9_2.1.i686, varnish-0:6.6.2-3.el9_2.1.ppc64le, varnish-0:6.6.2-3.el9_2.1.s390x and 11 more packages",
           "product_ids": [
             "rocky-9-appstream:varnish-0:6.6.2-3.el9_2.1.i686",
             "rocky-9-appstream:varnish-0:6.6.2-3.el9_2.1.ppc64le",
@@ -462,7 +536,10 @@
             "rocky-9-crb:varnish-devel-0:6.6.2-3.el9_2.1.x86_64",
             "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.ppc64le",
             "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.s390x",
-            "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.x86_64"
+            "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.x86_64",
+            "rocky-9-appstream:varnish-0:6.6.2-8.el9.aarch64",
+            "rocky-9-crb:varnish-devel-0:6.6.2-8.el9.aarch64",
+            "rocky-9-appstream:varnish-docs-0:6.6.2-8.el9.aarch64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -488,7 +565,10 @@
             "rocky-9-crb:varnish-devel-0:6.6.2-3.el9_2.1.x86_64",
             "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.ppc64le",
             "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.s390x",
-            "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.x86_64"
+            "rocky-9-appstream:varnish-docs-0:6.6.2-3.el9_2.1.x86_64",
+            "rocky-9-appstream:varnish-0:6.6.2-8.el9.aarch64",
+            "rocky-9-crb:varnish-devel-0:6.6.2-8.el9.aarch64",
+            "rocky-9-appstream:varnish-docs-0:6.6.2-8.el9.aarch64"
           ]
         }
       ]
