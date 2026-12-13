@@ -1,0 +1,973 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "High"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Copyright (c) CIQ, Inc. Advisory content is derived from Red Hat advisories (https://access.redhat.com/errata/), (C) Red Hat, Inc., used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); modified by CIQ.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "notes": [
+      {
+        "category": "summary",
+        "text": "CIQ security update for qemu-kvm",
+        "title": "Summary"
+      },
+      {
+        "category": "description",
+        "text": "This advisory aggregates security fixes for the qemu-kvm SRPM in CIQ LTS 10.2. It addresses 1 CVE: CVE-2026-12080.",
+        "title": "Description"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to the original copyright holder(s) and provide a link to the original.",
+        "title": "Terms of Use"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "issuing_authority": "Ctrl IQ, Inc Security Team",
+      "name": "Ctrl IQ, Inc",
+      "namespace": "https://www.ciq.com"
+    },
+    "references": [
+      {
+        "category": "external",
+        "summary": "CIQ Security Advisories",
+        "url": "https://github.com/ctrliq/advisories"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-12080",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-12080.json"
+      },
+      {
+        "category": "self",
+        "summary": "Canonical URL for this CSAF document",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2026/ciqsa-2026_2085.json"
+      }
+    ],
+    "title": "qemu-kvm security update (CVE-2026-12080)",
+    "tracking": {
+      "current_release_date": "2026-12-13T07:03:01.765085+00:00",
+      "generator": {
+        "date": "2026-12-13T07:03:01.765085+00:00",
+        "engine": {
+          "name": "CIQ Errata Management CSAF Generator",
+          "version": "2.0.3"
+        }
+      },
+      "id": "CIQSA-2026:2085",
+      "initial_release_date": "2026-12-13T07:03:01.765085+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-13T07:03:01.765085+00:00",
+          "number": "1.0.0",
+          "summary": "Initial release - 1 CVE fixed"
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "CIQ LTS 10.2",
+                "product": {
+                  "name": "CIQ LTS 10.2",
+                  "product_id": "lts-10.2",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:10.2:*:*:*:*:*:*:lts"
+                  }
+                }
+              }
+            ],
+            "category": "product_family",
+            "name": "CIQ LTS"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-guest-agent@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-audio-pa@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-block-blkio@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-block-curl@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-block-rbd@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-common@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-core@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-display-virtio-gpu@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-display-virtio-gpu-pci@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-usb-host@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-usb-redirect@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-docs@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-tools@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-pr-helper@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                "product": {
+                  "name": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_id": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-img@10.1.0-16.1.el10_2_ciq.5?arch=aarch64&epoch=18"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-guest-agent@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-img@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-audio-pa@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-block-blkio@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-block-curl@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-block-rbd@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-common@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-core@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-display-virtio-gpu@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-display-virtio-gpu-pci@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-display-virtio-vga@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-usb-host@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-device-usb-redirect@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-docs@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-tools@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-ui-egl-headless@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-kvm-ui-opengl@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                "product": {
+                  "name": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_id": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/qemu-pr-helper@10.1.0-16.1.el10_2_ciq.5?arch=x86_64&epoch=18"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "x86_64"
+          }
+        ],
+        "category": "vendor",
+        "name": "CIQ"
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64"
+        },
+        "product_reference": "qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        },
+        "product_reference": "qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-12080",
+      "cwe": {
+        "id": "CWE-61",
+        "name": "UNIX Symbolic Link (Symlink) Following"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-12080",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+          "lts-10.2:qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+          "lts-10.2:qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update qemu-kvm to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.3,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "REQUIRED",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.aarch64",
+            "lts-10.2:qemu-guest-agent-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-img-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-audio-pa-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-block-blkio-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-block-curl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-block-rbd-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-common-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-core-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-display-virtio-gpu-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-display-virtio-gpu-pci-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-display-virtio-vga-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-usb-host-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-device-usb-redirect-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-docs-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-tools-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-ui-egl-headless-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-kvm-ui-opengl-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-pr-helper-18:10.1.0-16.1.el10_2_ciq.5.x86_64",
+            "lts-10.2:qemu-img-18:10.1.0-16.1.el10_2_ciq.5.aarch64"
+          ]
+        }
+      ]
+    }
+  ]
+}
