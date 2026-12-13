@@ -20,7 +20,7 @@
       },
       {
         "category": "description",
-        "text": "This advisory aggregates security fixes for the krb5 SRPM in CIQ CentOS Bridge 7.9. It addresses 3 CVEs: CVE-2024-3596, CVE-2017-15088, CVE-2021-37750.",
+        "text": "This advisory aggregates security fixes for the krb5 SRPM in CIQ CentOS Bridge 7.9. It addresses 2 CVEs: CVE-2017-15088, CVE-2021-37750.",
         "title": "Description"
       },
       {
@@ -43,11 +43,6 @@
       },
       {
         "category": "external",
-        "summary": "VEX document for CVE-2024-3596",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2024/cve-2024-3596.json"
-      },
-      {
-        "category": "external",
         "summary": "VEX document for CVE-2017-15088",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2017/cve-2017-15088.json"
       },
@@ -64,9 +59,9 @@
     ],
     "title": "krb5 security update for CIQ CentOS Bridge 7.9",
     "tracking": {
-      "current_release_date": "2026-12-12T07:01:57.029882+00:00",
+      "current_release_date": "2026-12-13T07:02:49.784784+00:00",
       "generator": {
-        "date": "2026-12-12T07:01:57.029882+00:00",
+        "date": "2026-12-13T07:02:49.784784+00:00",
         "engine": {
           "name": "CIQ Errata Management CSAF Generator",
           "version": "2.0.3"
@@ -89,10 +84,15 @@
           "date": "2026-12-12T07:01:57.037577+00:00",
           "number": "1.0.2",
           "summary": "Update"
+        },
+        {
+          "date": "2026-12-13T07:02:49.792203+00:00",
+          "number": "1.0.3",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.2"
+      "version": "1.0.3"
     }
   },
   "product_tree": {
@@ -417,95 +417,6 @@
     ]
   },
   "vulnerabilities": [
-    {
-      "cve": "CVE-2024-3596",
-      "cwe": {
-        "id": "CWE-354",
-        "name": "Improper Validation of Integrity Check Value"
-      },
-      "notes": [
-        {
-          "category": "description",
-          "text": "Security vulnerability CVE-2024-3596",
-          "title": "Vulnerability Description"
-        }
-      ],
-      "product_status": {
-        "fixed": [
-          "cbr-7.9-bridge:krb5-server-0:1.15.1-57.el7_9.ciqcbr.i686",
-          "cbr-7.9-bridge:krb5-workstation-0:1.15.1-57.el7_9.ciqcbr.i686",
-          "cbr-7.9-bridge:krb5-pkinit-0:1.15.1-57.el7_9.ciqcbr.i686",
-          "cbr-7.9-bridge:krb5-server-ldap-0:1.15.1-57.el7_9.ciqcbr.i686",
-          "cbr-7.9-bridge:krb5-devel-0:1.15.1-57.el7_9.ciqcbr.i686",
-          "cbr-7.9-bridge:krb5-devel-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-          "cbr-7.9-bridge:krb5-workstation-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-          "cbr-7.9-bridge:libkadm5-0:1.15.1-57.el7_9.ciqcbr.i686",
-          "cbr-7.9-bridge:libkadm5-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-          "cbr-7.9-bridge:krb5-libs-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-          "cbr-7.9-bridge:krb5-libs-0:1.15.1-57.el7_9.ciqcbr.i686",
-          "cbr-7.9-bridge:krb5-pkinit-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-          "cbr-7.9-bridge:krb5-server-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-          "cbr-7.9-bridge:krb5-server-ldap-0:1.15.1-57.el7_9.ciqcbr.x86_64"
-        ]
-      },
-      "remediations": [
-        {
-          "category": "vendor_fix",
-          "details": "Update krb5 to the latest version from CIQ repositories",
-          "product_ids": [
-            "cbr-7.9-bridge:krb5-server-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-workstation-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-pkinit-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-server-ldap-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-devel-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-devel-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-workstation-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:libkadm5-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:libkadm5-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-libs-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-libs-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-pkinit-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-server-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-server-ldap-0:1.15.1-57.el7_9.ciqcbr.x86_64"
-          ],
-          "url": "https://github.com/ctrliq/advisories"
-        }
-      ],
-      "scores": [
-        {
-          "cvss_v3": {
-            "attackComplexity": "HIGH",
-            "attackVector": "NETWORK",
-            "availabilityImpact": "HIGH",
-            "baseScore": 9.0,
-            "baseSeverity": "CRITICAL",
-            "confidentialityImpact": "HIGH",
-            "integrityImpact": "HIGH",
-            "privilegesRequired": "NONE",
-            "scope": "CHANGED",
-            "userInteraction": "NONE",
-            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-            "version": "3.1"
-          },
-          "products": [
-            "cbr-7.9-bridge:krb5-server-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-workstation-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-pkinit-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-server-ldap-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-devel-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-devel-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-workstation-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:libkadm5-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:libkadm5-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-libs-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-libs-0:1.15.1-57.el7_9.ciqcbr.i686",
-            "cbr-7.9-bridge:krb5-pkinit-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-server-0:1.15.1-57.el7_9.ciqcbr.x86_64",
-            "cbr-7.9-bridge:krb5-server-ldap-0:1.15.1-57.el7_9.ciqcbr.x86_64"
-          ]
-        }
-      ]
-    },
     {
       "cve": "CVE-2017-15088",
       "cwe": {
