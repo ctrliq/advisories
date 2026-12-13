@@ -99,12 +99,12 @@
     ],
     "title": "Moderate: frr security update",
     "tracking": {
-      "current_release_date": "2026-09-01T23:30:49.659153+00:00",
+      "current_release_date": "2026-12-13T07:01:43.929775+00:00",
       "generator": {
-        "date": "2026-09-01T23:30:49.659153+00:00",
+        "date": "2026-12-13T07:01:43.929775+00:00",
         "engine": {
           "name": "CIQ Rocky Clone Generator",
-          "version": "1.0.3"
+          "version": "1.1.0"
         }
       },
       "id": "CRLSA-2024:0130",
@@ -119,10 +119,15 @@
           "date": "2026-09-01T23:30:49.663149+00:00",
           "number": "1.0.1",
           "summary": "Update"
+        },
+        {
+          "date": "2026-12-13T07:01:43.943726+00:00",
+          "number": "1.0.2",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   },
   "product_tree": {
@@ -145,6 +150,45 @@
             ],
             "category": "product_family",
             "name": "CIQ Repositories"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "frr-0:7.5.1-22.el8.aarch64",
+                "product": {
+                  "name": "frr-0:7.5.1-22.el8.aarch64",
+                  "product_id": "frr-0:7.5.1-22.el8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/frr@7.5.1-22.el8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "frr-debuginfo-0:7.5.1-22.el8.aarch64",
+                "product": {
+                  "name": "frr-debuginfo-0:7.5.1-22.el8.aarch64",
+                  "product_id": "frr-debuginfo-0:7.5.1-22.el8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/frr-debuginfo@7.5.1-22.el8?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "frr-debugsource-0:7.5.1-22.el8.aarch64",
+                "product": {
+                  "name": "frr-debugsource-0:7.5.1-22.el8.aarch64",
+                  "product_id": "frr-debugsource-0:7.5.1-22.el8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/frr-debugsource@7.5.1-22.el8?arch=aarch64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
           },
           {
             "branches": [
@@ -228,6 +272,33 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "frr-0:7.5.1-22.el8.aarch64 as a component of Rocky Linux from CIQ 8 AppStream",
+          "product_id": "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64"
+        },
+        "product_reference": "frr-0:7.5.1-22.el8.aarch64",
+        "relates_to_product_reference": "rocky-8-appstream"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "frr-debuginfo-0:7.5.1-22.el8.aarch64 as a component of Rocky Linux from CIQ 8 AppStream",
+          "product_id": "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64"
+        },
+        "product_reference": "frr-debuginfo-0:7.5.1-22.el8.aarch64",
+        "relates_to_product_reference": "rocky-8-appstream"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "frr-debugsource-0:7.5.1-22.el8.aarch64 as a component of Rocky Linux from CIQ 8 AppStream",
+          "product_id": "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64"
+        },
+        "product_reference": "frr-debugsource-0:7.5.1-22.el8.aarch64",
+        "relates_to_product_reference": "rocky-8-appstream"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "frr-0:7.5.1-13.el8_9.3.src as a component of Rocky Linux from CIQ 8 AppStream",
           "product_id": "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src"
         },
@@ -275,6 +346,10 @@
   "vulnerabilities": [
     {
       "cve": "CVE-2023-38406",
+      "cwe": {
+        "id": "CWE-119",
+        "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer"
+      },
       "notes": [
         {
           "category": "description",
@@ -284,6 +359,9 @@
       ],
       "product_status": {
         "fixed": [
+          "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+          "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+          "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
           "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
           "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
           "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
@@ -294,8 +372,11 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Update to frr-0:7.5.1-13.el8_9.3.x86_64, frr-selinux-0:7.5.1-13.el8_9.3.noarch",
+          "details": "Update to frr-0:7.5.1-13.el8_9.3.x86_64, frr-0:7.5.1-22.el8.aarch64, frr-selinux-0:7.5.1-13.el8_9.3.noarch",
           "product_ids": [
+            "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
             "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
             "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
             "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
@@ -304,10 +385,34 @@
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
+            "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-selinux-0:7.5.1-13.el8_9.3.noarch"
+          ]
+        }
       ]
     },
     {
       "cve": "CVE-2023-38407",
+      "cwe": {
+        "id": "CWE-125",
+        "name": "Out-of-bounds Read"
+      },
       "notes": [
         {
           "category": "description",
@@ -317,6 +422,9 @@
       ],
       "product_status": {
         "fixed": [
+          "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+          "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+          "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
           "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
           "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
           "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
@@ -327,8 +435,11 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Update to frr-0:7.5.1-13.el8_9.3.x86_64, frr-selinux-0:7.5.1-13.el8_9.3.noarch",
+          "details": "Update to frr-0:7.5.1-13.el8_9.3.x86_64, frr-0:7.5.1-22.el8.aarch64, frr-selinux-0:7.5.1-13.el8_9.3.noarch",
           "product_ids": [
+            "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
             "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
             "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
             "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
@@ -336,6 +447,26 @@
             "rocky-8-appstream:frr-selinux-0:7.5.1-13.el8_9.3.noarch"
           ],
           "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
+            "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-selinux-0:7.5.1-13.el8_9.3.noarch"
+          ]
         }
       ]
     },
@@ -350,6 +481,9 @@
       ],
       "product_status": {
         "fixed": [
+          "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+          "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+          "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
           "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
           "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
           "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
@@ -360,8 +494,11 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Update to frr-0:7.5.1-13.el8_9.3.x86_64, frr-selinux-0:7.5.1-13.el8_9.3.noarch",
+          "details": "Update to frr-0:7.5.1-13.el8_9.3.x86_64, frr-0:7.5.1-22.el8.aarch64, frr-selinux-0:7.5.1-13.el8_9.3.noarch",
           "product_ids": [
+            "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
             "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
             "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
             "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
@@ -370,10 +507,34 @@
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
+            "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-selinux-0:7.5.1-13.el8_9.3.noarch"
+          ]
+        }
       ]
     },
     {
       "cve": "CVE-2023-47235",
+      "cwe": {
+        "id": "CWE-400",
+        "name": "Uncontrolled Resource Consumption"
+      },
       "notes": [
         {
           "category": "description",
@@ -383,6 +544,9 @@
       ],
       "product_status": {
         "fixed": [
+          "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+          "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+          "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
           "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
           "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
           "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
@@ -393,8 +557,11 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Update to frr-0:7.5.1-13.el8_9.3.x86_64, frr-selinux-0:7.5.1-13.el8_9.3.noarch",
+          "details": "Update to frr-0:7.5.1-13.el8_9.3.x86_64, frr-0:7.5.1-22.el8.aarch64, frr-selinux-0:7.5.1-13.el8_9.3.noarch",
           "product_ids": [
+            "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
             "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
             "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
             "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
@@ -402,6 +569,26 @@
             "rocky-8-appstream:frr-selinux-0:7.5.1-13.el8_9.3.noarch"
           ],
           "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-appstream:frr-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-22.el8.aarch64",
+            "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.src",
+            "rocky-8-appstream:frr-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-debuginfo-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-debugsource-0:7.5.1-13.el8_9.3.x86_64",
+            "rocky-8-appstream:frr-selinux-0:7.5.1-13.el8_9.3.noarch"
+          ]
         }
       ]
     }
