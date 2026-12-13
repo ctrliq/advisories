@@ -209,12 +209,12 @@
     ],
     "title": "Moderate: python-pillow security update",
     "tracking": {
-      "current_release_date": "2026-09-01T23:25:53.734202+00:00",
+      "current_release_date": "2026-12-13T07:01:49.428543+00:00",
       "generator": {
-        "date": "2026-09-01T23:25:53.734202+00:00",
+        "date": "2026-12-13T07:01:49.428543+00:00",
         "engine": {
           "name": "CIQ Rocky Clone Generator",
-          "version": "1.0.3"
+          "version": "1.1.0"
         }
       },
       "id": "CRLSA-2021:4149",
@@ -229,10 +229,15 @@
           "date": "2026-09-01T23:25:53.740040+00:00",
           "number": "1.0.1",
           "summary": "Update"
+        },
+        {
+          "date": "2026-12-13T07:01:49.455844+00:00",
+          "number": "1.0.2",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   },
   "product_tree": {
@@ -312,6 +317,17 @@
                     "purl": "pkg:rpm/ciq/python-pillow-debuginfo@5.1.1-16.el8?arch=aarch64"
                   }
                 }
+              },
+              {
+                "category": "product_version",
+                "name": "python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+                "product": {
+                  "name": "python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+                  "product_id": "python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/python-pillow-debugsource@5.1.1-19.el8?arch=aarch64"
+                  }
+                }
               }
             ],
             "category": "architecture",
@@ -377,6 +393,17 @@
                   "product_id": "python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
                   "product_identification_helper": {
                     "purl": "pkg:rpm/ciq/python-pillow-debuginfo@5.1.1-16.el8?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "python-pillow-debugsource-0:5.1.1-19.el8.x86_64",
+                "product": {
+                  "name": "python-pillow-debugsource-0:5.1.1-19.el8.x86_64",
+                  "product_id": "python-pillow-debugsource-0:5.1.1-19.el8.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/python-pillow-debugsource@5.1.1-19.el8?arch=x86_64"
                   }
                 }
               }
@@ -470,6 +497,24 @@
         },
         "product_reference": "python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
         "relates_to_product_reference": "rocky-8-appstream"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "python-pillow-debugsource-0:5.1.1-19.el8.aarch64 as a component of Rocky Linux from CIQ 8 AppStream",
+          "product_id": "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64"
+        },
+        "product_reference": "python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+        "relates_to_product_reference": "rocky-8-appstream"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "python-pillow-debugsource-0:5.1.1-19.el8.x86_64 as a component of Rocky Linux from CIQ 8 AppStream",
+          "product_id": "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
+        },
+        "product_reference": "python-pillow-debugsource-0:5.1.1-19.el8.x86_64",
+        "relates_to_product_reference": "rocky-8-appstream"
       }
     ]
   },
@@ -477,8 +522,8 @@
     {
       "cve": "CVE-2020-35653",
       "cwe": {
-        "id": "CWE-20",
-        "name": "Improper Input Validation"
+        "id": "CWE-125",
+        "name": "Out-of-bounds Read"
       },
       "notes": [
         {
@@ -497,7 +542,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -513,7 +560,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -535,7 +584,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -543,8 +594,8 @@
     {
       "cve": "CVE-2020-35655",
       "cwe": {
-        "id": "CWE-122",
-        "name": "Heap-based Buffer Overflow"
+        "id": "CWE-125",
+        "name": "Out-of-bounds Read"
       },
       "notes": [
         {
@@ -563,7 +614,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -579,7 +632,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -601,7 +656,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -629,7 +686,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -645,7 +704,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -667,7 +728,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -695,7 +758,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -711,7 +776,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -733,7 +800,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -761,7 +830,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -777,7 +848,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -799,7 +872,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -827,7 +902,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -843,7 +920,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -865,7 +944,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -893,7 +974,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -909,7 +992,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -931,7 +1016,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -939,8 +1026,8 @@
     {
       "cve": "CVE-2021-27921",
       "cwe": {
-        "id": "CWE-20",
-        "name": "Improper Input Validation"
+        "id": "CWE-1284",
+        "name": "Improper Validation of Specified Quantity in Input"
       },
       "notes": [
         {
@@ -959,7 +1046,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -975,7 +1064,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -997,7 +1088,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -1005,8 +1098,8 @@
     {
       "cve": "CVE-2021-27922",
       "cwe": {
-        "id": "CWE-20",
-        "name": "Improper Input Validation"
+        "id": "CWE-1284",
+        "name": "Improper Validation of Specified Quantity in Input"
       },
       "notes": [
         {
@@ -1025,7 +1118,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -1041,7 +1136,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -1063,7 +1160,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -1071,8 +1170,8 @@
     {
       "cve": "CVE-2021-27923",
       "cwe": {
-        "id": "CWE-20",
-        "name": "Improper Input Validation"
+        "id": "CWE-1284",
+        "name": "Improper Validation of Specified Quantity in Input"
       },
       "notes": [
         {
@@ -1091,7 +1190,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -1107,7 +1208,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -1129,7 +1232,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -1157,7 +1262,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -1173,7 +1280,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -1195,7 +1304,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -1203,8 +1314,8 @@
     {
       "cve": "CVE-2021-28676",
       "cwe": {
-        "id": "CWE-20",
-        "name": "Improper Input Validation"
+        "id": "CWE-835",
+        "name": "Loop with Unreachable Exit Condition ('Infinite Loop')"
       },
       "notes": [
         {
@@ -1223,7 +1334,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -1239,7 +1352,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -1261,7 +1376,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -1289,7 +1406,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -1305,7 +1424,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -1327,7 +1448,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -1355,7 +1478,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -1371,7 +1496,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -1393,7 +1520,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
@@ -1421,7 +1550,9 @@
           "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
           "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
           "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+          "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+          "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
         ]
       },
       "remediations": [
@@ -1437,7 +1568,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ],
           "url": "https://github.com/ctrliq/advisories"
         }
@@ -1459,7 +1592,9 @@
             "rocky-8-powertools:python3-pillow-tk-debuginfo-0:5.1.1-16.el8.x86_64",
             "rocky-8-appstream:python-pillow-0:5.1.1-16.el8.src",
             "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.aarch64",
-            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64"
+            "rocky-8-appstream:python-pillow-debuginfo-0:5.1.1-16.el8.x86_64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.aarch64",
+            "rocky-8-appstream:python-pillow-debugsource-0:5.1.1-19.el8.x86_64"
           ]
         }
       ]
