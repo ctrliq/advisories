@@ -1,0 +1,798 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "Medium"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Copyright (c) CIQ, Inc. Advisory content is derived from Red Hat advisories (https://access.redhat.com/errata/), (C) Red Hat, Inc., used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); modified by CIQ.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "notes": [
+      {
+        "category": "summary",
+        "text": "CIQ security update for systemd",
+        "title": "Summary"
+      },
+      {
+        "category": "description",
+        "text": "This advisory aggregates security fixes for the systemd SRPM in CIQ LTS 10.2. It addresses 2 CVEs: CVE-2026-15059, CVE-2026-4105.",
+        "title": "Description"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to the original copyright holder(s) and provide a link to the original.",
+        "title": "Terms of Use"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "issuing_authority": "Ctrl IQ, Inc Security Team",
+      "name": "Ctrl IQ, Inc",
+      "namespace": "https://www.ciq.com"
+    },
+    "references": [
+      {
+        "category": "external",
+        "summary": "CIQ Security Advisories",
+        "url": "https://github.com/ctrliq/advisories"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-15059",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-15059.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-4105",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-4105.json"
+      },
+      {
+        "category": "self",
+        "summary": "Canonical URL for this CSAF document",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2026/ciqsa-2026_2134.json"
+      }
+    ],
+    "title": "systemd security update for CIQ LTS 10.2",
+    "tracking": {
+      "current_release_date": "2026-12-17T07:01:13.436648+00:00",
+      "generator": {
+        "date": "2026-12-17T07:01:13.436648+00:00",
+        "engine": {
+          "name": "CIQ Errata Management CSAF Generator",
+          "version": "2.0.3"
+        }
+      },
+      "id": "CIQSA-2026:2134",
+      "initial_release_date": "2026-12-17T07:01:13.436648+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-17T07:01:13.436648+00:00",
+          "number": "1.0.0",
+          "summary": "Initial release - 2 CVEs fixed"
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "CIQ LTS 10.2",
+                "product": {
+                  "name": "CIQ LTS 10.2",
+                  "product_id": "lts-10.2",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:10.2:*:*:*:*:*:*:lts"
+                  }
+                }
+              }
+            ],
+            "category": "product_family",
+            "name": "CIQ LTS"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-boot-unsigned@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-container@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-devel@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-journal-remote@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-libs@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-oomd@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-pam@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-resolved@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                "product": {
+                  "name": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_id": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-udev@257-23.2.el10_2_ciq.2.rocky.0.1?arch=aarch64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+                "product": {
+                  "name": "systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+                  "product_id": "systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-rpm-macros@257-23.2.el10_2_ciq.2.rocky.0.1?arch=noarch"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+                "product": {
+                  "name": "systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+                  "product_id": "systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-ukify@257-23.2.el10_2_ciq.2.rocky.0.1?arch=noarch"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "noarch"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-boot-unsigned@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-container@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-devel@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-journal-remote@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-libs@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-oomd@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-pam@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-resolved@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                "product": {
+                  "name": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_id": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/systemd-udev@257-23.2.el10_2_ciq.2.rocky.0.1?arch=x86_64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "x86_64"
+          }
+        ],
+        "category": "vendor",
+        "name": "CIQ"
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch"
+        },
+        "product_reference": "systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64"
+        },
+        "product_reference": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch"
+        },
+        "product_reference": "systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        },
+        "product_reference": "systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-15059",
+      "cwe": {
+        "id": "CWE-22",
+        "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-15059",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+          "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+          "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update systemd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+            "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+            "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "HIGH",
+            "baseScore": 5.5,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+            "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+            "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-4105",
+      "cwe": {
+        "id": "CWE-284",
+        "name": "Improper Access Control"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-4105",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+          "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+          "lts-10.2:systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+          "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+          "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update systemd to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+            "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+            "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "HIGH",
+            "baseScore": 6.7,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "REQUIRED",
+            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-rpm-macros-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+            "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.aarch64",
+            "lts-10.2:systemd-ukify-0:257-23.2.el10_2_ciq.2.rocky.0.1.noarch",
+            "lts-10.2:systemd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-boot-unsigned-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-container-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-devel-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-journal-remote-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-libs-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-oomd-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-pam-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-resolved-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64",
+            "lts-10.2:systemd-udev-0:257-23.2.el10_2_ciq.2.rocky.0.1.x86_64"
+          ]
+        }
+      ]
+    }
+  ]
+}
