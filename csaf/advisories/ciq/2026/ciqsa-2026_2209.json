@@ -1,0 +1,3338 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "Critical"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Copyright (c) CIQ, Inc. Advisory content is derived from Red Hat advisories (https://access.redhat.com/errata/), (C) Red Hat, Inc., used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); modified by CIQ.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "notes": [
+      {
+        "category": "summary",
+        "text": "CIQ security update for php8.4",
+        "title": "Summary"
+      },
+      {
+        "category": "description",
+        "text": "This advisory aggregates security fixes for the php8.4 SRPM in CIQ LTS 10.2. It addresses 11 CVEs: CVE-2026-150739, CVE-2026-150728, CVE-2026-151056, CVE-2026-151070, CVE-2026-128988, and 6 more.",
+        "title": "Description"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to the original copyright holder(s) and provide a link to the original.",
+        "title": "Terms of Use"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "issuing_authority": "Ctrl IQ, Inc Security Team",
+      "name": "Ctrl IQ, Inc",
+      "namespace": "https://www.ciq.com"
+    },
+    "references": [
+      {
+        "category": "external",
+        "summary": "CIQ Security Advisories",
+        "url": "https://github.com/ctrliq/advisories"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-150739",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-150739.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-150728",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-150728.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-151056",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-151056.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-151070",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-151070.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-128988",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-128988.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-150691",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-150691.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2024-8928",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2024/cve-2024-8928.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-150690",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-150690.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-151055",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-151055.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-150387",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-150387.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-151083",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-151083.json"
+      },
+      {
+        "category": "self",
+        "summary": "Canonical URL for this CSAF document",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2026/ciqsa-2026_2209.json"
+      }
+    ],
+    "title": "php8.4 security update for CIQ LTS 10.2",
+    "tracking": {
+      "current_release_date": "2026-12-23T07:01:34.390293+00:00",
+      "generator": {
+        "date": "2026-12-23T07:01:34.390293+00:00",
+        "engine": {
+          "name": "CIQ Errata Management CSAF Generator",
+          "version": "2.0.3"
+        }
+      },
+      "id": "CIQSA-2026:2209",
+      "initial_release_date": "2026-12-23T07:01:34.390293+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-23T07:01:34.390293+00:00",
+          "number": "1.0.0",
+          "summary": "Initial release - 11 CVEs fixed"
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "CIQ LTS 10.2",
+                "product": {
+                  "name": "CIQ LTS 10.2",
+                  "product_id": "lts-10.2",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:10.2:*:*:*:*:*:*:lts"
+                  }
+                }
+              }
+            ],
+            "category": "product_family",
+            "name": "CIQ LTS"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-cli@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-common@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-dba@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-bcmath@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-fpm@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-gd@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-gmp@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-intl@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-ldap@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-dbg@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-devel@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-embedded@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-enchant@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-ffi@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-mbstring@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-mysqlnd@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-odbc@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-opcache@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-pdo@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-pgsql@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-process@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-snmp@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-soap@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                "product": {
+                  "name": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_id": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-xml@8.4.29-1.1.el10_2_ciq?arch=aarch64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-xml@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-process@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-snmp@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-soap@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-bcmath@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-cli@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-common@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-dba@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-dbg@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-devel@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-embedded@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-enchant@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-ffi@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-fpm@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-gd@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-gmp@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-intl@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-ldap@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-mbstring@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-mysqlnd@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-odbc@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-opcache@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-pdo@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                "product": {
+                  "name": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_id": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/php8.4-pgsql@8.4.29-1.1.el10_2_ciq?arch=x86_64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "x86_64"
+          }
+        ],
+        "category": "vendor",
+        "name": "CIQ"
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64"
+        },
+        "product_reference": "php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64 as a component of CIQ LTS 10.2",
+          "product_id": "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        },
+        "product_reference": "php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64",
+        "relates_to_product_reference": "lts-10.2"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-150739",
+      "cwe": {
+        "id": "CWE-834",
+        "name": "Excessive Iteration"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-150739",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 5.9,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-150728",
+      "cwe": {
+        "id": "CWE-22",
+        "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-150728",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 3.7,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-151056",
+      "cwe": {
+        "id": "CWE-770",
+        "name": "Allocation of Resources Without Limits or Throttling"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-151056",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "LOW",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-151070",
+      "cwe": {
+        "id": "CWE-89",
+        "name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-151070",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 7.4,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-128988",
+      "cwe": {
+        "id": "CWE-78",
+        "name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-128988",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 8.1,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-150691",
+      "cwe": {
+        "id": "CWE-459",
+        "name": "Incomplete Cleanup"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-150691",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 8.1,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-8928",
+      "cwe": {
+        "id": "CWE-459",
+        "name": "Incomplete Cleanup"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2024-8928",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-150690",
+      "cwe": {
+        "id": "CWE-843",
+        "name": "Access of Resource Using Incompatible Type ('Type Confusion')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-150690",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 5.9,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-151055",
+      "cwe": {
+        "id": "CWE-835",
+        "name": "Loop with Unreachable Exit Condition ('Infinite Loop')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-151055",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "LOW",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-150387",
+      "cwe": {
+        "id": "CWE-79",
+        "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-150387",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 6.1,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "CHANGED",
+            "userInteraction": "REQUIRED",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-151083",
+      "cwe": {
+        "id": "CWE-125",
+        "name": "Out-of-bounds Read"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-151083",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+          "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+          "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update php8.4 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 3.7,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-process-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-snmp-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-soap-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-xml-0:8.4.29-1.1.el10_2_ciq.aarch64",
+            "lts-10.2:php8.4-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-bcmath-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-cli-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-common-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dba-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-dbg-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-devel-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-embedded-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-enchant-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ffi-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-fpm-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-gmp-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-intl-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-ldap-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mbstring-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-mysqlnd-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-odbc-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-opcache-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pdo-0:8.4.29-1.1.el10_2_ciq.x86_64",
+            "lts-10.2:php8.4-pgsql-0:8.4.29-1.1.el10_2_ciq.x86_64"
+          ]
+        }
+      ]
+    }
+  ]
+}
