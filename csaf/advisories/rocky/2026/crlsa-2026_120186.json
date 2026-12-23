@@ -1,0 +1,3298 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "Unknown"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Copyright (c) CIQ, Inc. Advisory content is derived from Red Hat advisories (https://access.redhat.com/errata/), (C) Red Hat, Inc., used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); modified by CIQ.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "notes": [
+      {
+        "category": "summary",
+        "text": "An update is available for kernel-rt.\nThis update affects Rocky Linux 8.\nA Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE list",
+        "title": "Topic"
+      },
+      {
+        "category": "description",
+        "text": "The kernel-rt packages provide the Real Time Linux Kernel, which enables fine-tuning for systems with extremely high determinism requirements.\n\nSecurity Fix(es):\n\n* kernel: KVM: arm64: vgic-its: Reject restored DTE with out-of-range num_eventid_bits (CVE-2026-64106)\n\n* kernel: audit: Fix data races of skb_queue_len() readers on audit_queue (CVE-2026-64435)\n\n* kernel: USB: serial: io_edgeport: cap received transmit credits (CVE-2026-68365)\n\n* kernel: libceph: Fix multiplication overflow in decode_new_up_state_weight() (CVE-2026-68158)\n\n* kernel: net: mana: Validate the packet length reported by the NIC (CVE-2026-72065)\n\n* kernel: KVM: Move kvm_io_bus_get_dev() locking responsibilities to callers (CVE-2026-72282)\n\n* kernel: audit: avoid dropping live tree ref on fsnotify rule autoremove (CVE-2026-89643)\n\n* kernel: libceph: reject buckets with mismatched CRUSH ids (CVE-2026-89656)\n\n* kernel: RDMA/mlx5: Fix integer overflow of user QP buffer size (CVE-2026-90435)\n\n* kernel: net/mlx5: E-Switch: fix use-after-free in mlx5_eswitch_termtbl_put (CVE-2026-98015)\n\n* kernel: net: openvswitch: fix use-after-free of the flow table mask array (CVE-2026-97611)\n\n* kernel: ipv6: sr: restore network header before routing and forwarding (CVE-2026-98096)\n\n* kernel: openvswitch: avoid reallocating confirmed conntrack labels (CVE-2026-98251)\n\n* kernel: RDMA/rxe: Fix integer overflow in mr_check_range() leading to OOB access (CVE-2026-98365)\n\n* kernel: selinux: recheck intermediate backing files on mprotect() (CVE-2026-98214)\n\n* kernel: kernel: Denial of Service via integer overflow in Ceph snap trace bounds check (CVE-2026-99304)\n\n* kernel: kernel: Ceph: out-of-bounds write via oversized inline data (CVE-2026-99590)\n\n* kernel: kernel: Denial of Service via process reference leak in POSIX CPU timers (CVE-2026-99942)\n\n* kernel: kernel: Denial of Service via improper plug cleanup in NVMe target (CVE-2026-99852)\n\n* kernel: kernel: mana: Denial of Service via unhandled throttled event notifications (CVE-2026-139795)\n\n* kernel: kernel: Denial of Service via improper packet buffer handling in Open vSwitch (CVE-2026-139093)\n\n* kernel: kernel: out-of-bounds memory write via integer underflow in crypto decompressor (CVE-2026-142850)\n\n* kernel: kernel: Denial of Service via race condition in USB serial driver (CVE-2026-142967)\n\n* kernel: kernel: Use-after-free in io_edgeport USB serial driver on device disconnect (CVE-2026-142964)\n\n* kernel: kernel: hv_netvsc: Denial of Service via malformed packet metadata (CVE-2026-143140)\n\n* kernel: kernel: Denial of service via invalid TCP socket state transitions (CVE-2026-143204)\n\n* kernel: kernel: Denial of Service via deadlock in NVMe-RDMA connection handling (CVE-2026-143285)\n\n* kernel: kernel: Out-of-bounds data access via integer overflow in NVMe target file backend (CVE-2026-143511)\n\n* kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking (CVE-2026-145930)\n\n* kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling (CVE-2026-146213)\n\n* kernel: kernel: Denial of Service via invalid locking context in iSCSI target timeout handling (CVE-2026-146025)\n\nBug Fix(es) and Enhancement(s):\n\n* nfs: infinite readahead retry loop on non-fatal read error while holding inode->i_rwsem (JIRA:Rocky Linux-302925)\n\n* [Rocky Linux-8.10.z] RDMA/mlx5: Backport security fixes (JIRA:Rocky Linux-305182)\n\n* [Rocky Linux-8.10.z] net/mlx5: Backport security fixes (JIRA:Rocky Linux-305185)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n\nThis advisory is provided by Ctrl IQ, Inc for Rocky Linux systems. For more information about CIQ security practices, visit https://ciq.com/security.",
+        "title": "Description"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to the original copyright holder(s) and provide a link to the original.",
+        "title": "Terms of Use"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "issuing_authority": "Ctrl IQ, Inc Security Team",
+      "name": "Ctrl IQ, Inc",
+      "namespace": "https://www.ciq.com"
+    },
+    "references": [
+      {
+        "category": "external",
+        "summary": "Bug fix 2502606",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2502606"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2507043",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2507043"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2513241",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2513241"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2513428",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2513428"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2516327",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2516327"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2516623",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2516623"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2532025",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2532025"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2532365",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2532365"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2536408",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2536408"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2541026",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2541026"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2541043",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2541043"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2541297",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2541297"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2546411",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2546411"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2546413",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2546413"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2546537",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2546537"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2573829",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2573829"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2577636",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2577636"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2586262",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2586262"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2586324",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2586324"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2586884",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2586884"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2587229",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2587229"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2589394",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2589394"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2589674",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2589674"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2589720",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2589720"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2589864",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2589864"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2589917",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2589917"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2589962",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2589962"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2591845",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2591845"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2600731",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2600731"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2600829",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2600829"
+      },
+      {
+        "category": "external",
+        "summary": "Bug fix 2600834",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2600834"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:120186",
+        "url": "https://errata.build.resf.org/RLSA-2026:120186"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:120186",
+        "url": "https://access.redhat.com/errata/RHSA-2026:120186"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat CSAF document for RHSA-2026:120186",
+        "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2026_120186.json"
+      },
+      {
+        "category": "self",
+        "summary": "CIQ Security Advisory CRLSA-2026:120186",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/rocky/2026/crlsa-2026_120186.json"
+      }
+    ],
+    "title": "Important: kernel-rt security, bug fix, and enhancement update",
+    "tracking": {
+      "current_release_date": "2026-12-23T07:01:17.630856+00:00",
+      "generator": {
+        "date": "2026-12-23T07:01:17.630856+00:00",
+        "engine": {
+          "name": "CIQ Rocky Clone Generator",
+          "version": "1.1.0"
+        }
+      },
+      "id": "CRLSA-2026:120186",
+      "initial_release_date": "2026-12-22T06:09:37.226903+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-22T06:09:37.226903+00:00",
+          "number": "1.0.0",
+          "summary": "Initial release"
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Rocky Linux from CIQ 8 NFV",
+                "product": {
+                  "name": "Rocky Linux from CIQ 8 NFV",
+                  "product_id": "rocky-8-nfv",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:8:*:*:*:*:*:*:nfv"
+                  }
+                }
+              }
+            ],
+            "category": "product_family",
+            "name": "CIQ Repositories"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+                "product": {
+                  "name": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+                  "product_id": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt@4.18.0-553.201.1.rt7.542.el8_10?arch=src"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "src"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-core@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debug@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debug-core@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debug-debuginfo@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debug-devel@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debuginfo@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debuginfo-common-x86_64@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debug-kvm@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debug-modules@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-debug-modules-extra@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-devel@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-kvm@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-modules@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                "product": {
+                  "name": "kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_id": "kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/kernel-rt-modules-extra@4.18.0-553.201.1.rt7.542.el8_10?arch=x86_64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "x86_64"
+          }
+        ],
+        "category": "vendor",
+        "name": "CIQ"
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src"
+        },
+        "product_reference": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 as a component of Rocky Linux from CIQ 8 NFV",
+          "product_id": "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        },
+        "product_reference": "kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+        "relates_to_product_reference": "rocky-8-nfv"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-64106",
+      "cwe": {
+        "id": "CWE-20",
+        "name": "Improper Input Validation"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-64106",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 5.5,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-64435",
+      "cwe": {
+        "id": "CWE-820",
+        "name": "Missing Synchronization"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-64435",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.3,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-68158",
+      "cwe": {
+        "id": "CWE-20",
+        "name": "Improper Input Validation"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-68158",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-72065",
+      "cwe": {
+        "id": "CWE-20",
+        "name": "Improper Input Validation"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-72065",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-72282",
+      "cwe": {
+        "id": "CWE-416",
+        "name": "Use After Free"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-72282",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.0,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-68365",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-68365",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.0,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-89643",
+      "cwe": {
+        "id": "CWE-825",
+        "name": "Expired Pointer Dereference"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-89643",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-89656",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-89656",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-98015",
+      "cwe": {
+        "id": "CWE-416",
+        "name": "Use After Free"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-98015",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 4.7,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-97611",
+      "cwe": {
+        "id": "CWE-416",
+        "name": "Use After Free"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-97611",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.0,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-98365",
+      "cwe": {
+        "id": "CWE-284",
+        "name": "Improper Access Control"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-98365",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 6.4,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-98214",
+      "cwe": {
+        "id": "CWE-863",
+        "name": "Incorrect Authorization"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-98214",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 5.8,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-98251",
+      "cwe": {
+        "id": "CWE-416",
+        "name": "Use After Free"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-98251",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 8.1,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-90435",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-90435",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-98096",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-98096",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.4,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-99304",
+      "cwe": {
+        "id": "CWE-125",
+        "name": "Out-of-bounds Read"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-99304",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-99590",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-99590",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 8.1,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-99852",
+      "cwe": {
+        "id": "CWE-825",
+        "name": "Expired Pointer Dereference"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-99852",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 8.1,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-99942",
+      "cwe": {
+        "id": "CWE-911",
+        "name": "Improper Update of Reference Count"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-99942",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139093",
+      "cwe": {
+        "id": "CWE-617",
+        "name": "Reachable Assertion"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-139093",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139795",
+      "cwe": {
+        "id": "CWE-431",
+        "name": "Missing Handler"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-139795",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142964",
+      "cwe": {
+        "id": "CWE-825",
+        "name": "Expired Pointer Dereference"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-142964",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142967",
+      "cwe": {
+        "id": "CWE-825",
+        "name": "Expired Pointer Dereference"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-142967",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143140",
+      "cwe": {
+        "id": "CWE-835",
+        "name": "Loop with Unreachable Exit Condition ('Infinite Loop')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-143140",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143204",
+      "cwe": {
+        "id": "CWE-841",
+        "name": "Improper Enforcement of Behavioral Workflow"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-143204",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143285",
+      "cwe": {
+        "id": "CWE-833",
+        "name": "Deadlock"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-143285",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142850",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-142850",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143511",
+      "cwe": {
+        "id": "CWE-190",
+        "name": "Integer Overflow or Wraparound"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-143511",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145930",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-145930",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146025",
+      "cwe": {
+        "id": "CWE-663",
+        "name": "Use of a Non-reentrant Function in a Concurrent Context"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-146025",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146213",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-146213",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+          "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+          "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update to kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64, kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64 and 9 more packages",
+          "product_ids": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.src",
+            "rocky-8-nfv:kernel-rt-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-core-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debuginfo-common-x86_64-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-debug-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-devel-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-kvm-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64",
+            "rocky-8-nfv:kernel-rt-modules-extra-0:4.18.0-553.201.1.rt7.542.el8_10.x86_64"
+          ]
+        }
+      ]
+    }
+  ]
+}
