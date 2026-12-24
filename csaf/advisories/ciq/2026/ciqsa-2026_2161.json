@@ -20,7 +20,7 @@
       },
       {
         "category": "description",
-        "text": "This advisory aggregates security fixes for the bind9.16 SRPM in CIQ LTS 8.6. It addresses 19 CVEs: CVE-2026-5946, CVE-2025-40780, CVE-2026-96888, CVE-2026-10723, CVE-2026-1519, and 14 more.",
+        "text": "This advisory aggregates security fixes for the bind9.16 SRPM in CIQ LTS 8.6. It addresses 19 CVEs: CVE-2026-5946, CVE-2025-40780, CVE-2026-96888, CVE-2026-19667, CVE-2026-10723, and 14 more.",
         "title": "Description"
       },
       {
@@ -58,6 +58,11 @@
       },
       {
         "category": "external",
+        "summary": "VEX document for CVE-2026-19667",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-19667.json"
+      },
+      {
+        "category": "external",
         "summary": "VEX document for CVE-2026-10723",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-10723.json"
       },
@@ -65,11 +70,6 @@
         "category": "external",
         "summary": "VEX document for CVE-2026-1519",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-1519.json"
-      },
-      {
-        "category": "external",
-        "summary": "VEX document for CVE-2026-19666",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-19666.json"
       },
       {
         "category": "external",
@@ -93,6 +93,11 @@
       },
       {
         "category": "external",
+        "summary": "VEX document for CVE-2026-19666",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-19666.json"
+      },
+      {
+        "category": "external",
         "summary": "VEX document for CVE-2026-11622",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-11622.json"
       },
@@ -108,18 +113,8 @@
       },
       {
         "category": "external",
-        "summary": "VEX document for CVE-2026-80274",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-80274.json"
-      },
-      {
-        "category": "external",
         "summary": "VEX document for CVE-2026-94300",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-94300.json"
-      },
-      {
-        "category": "external",
-        "summary": "VEX document for CVE-2026-19667",
-        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-19667.json"
       },
       {
         "category": "external",
@@ -137,6 +132,11 @@
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-97313.json"
       },
       {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-80274",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-80274.json"
+      },
+      {
         "category": "self",
         "summary": "Canonical URL for this CSAF document",
         "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2026/ciqsa-2026_2161.json"
@@ -144,9 +144,9 @@
     ],
     "title": "bind9.16 security update for CIQ LTS 8.6",
     "tracking": {
-      "current_release_date": "2026-12-18T07:02:46.063706+00:00",
+      "current_release_date": "2026-12-24T07:05:34.091380+00:00",
       "generator": {
-        "date": "2026-12-18T07:02:46.063706+00:00",
+        "date": "2026-12-24T07:05:34.091380+00:00",
         "engine": {
           "name": "CIQ Errata Management CSAF Generator",
           "version": "2.0.3"
@@ -159,10 +159,15 @@
           "date": "2026-12-18T07:02:46.063706+00:00",
           "number": "1.0.0",
           "summary": "Initial release - 19 CVEs fixed"
+        },
+        {
+          "date": "2026-12-24T07:05:34.106263+00:00",
+          "number": "1.0.1",
+          "summary": "Update"
         }
       ],
       "status": "final",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   },
   "product_tree": {
@@ -610,6 +615,80 @@
       ]
     },
     {
+      "cve": "CVE-2026-19667",
+      "cwe": {
+        "id": "CWE-190",
+        "name": "Integer Overflow or Wraparound"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-19667",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+          "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+          "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update bind9.16 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-10723",
       "cwe": {
         "id": "CWE-345",
@@ -693,80 +772,6 @@
         {
           "category": "description",
           "text": "Security vulnerability CVE-2026-1519",
-          "title": "Vulnerability Description"
-        }
-      ],
-      "product_status": {
-        "fixed": [
-          "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-          "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-          "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-        ]
-      },
-      "remediations": [
-        {
-          "category": "vendor_fix",
-          "details": "Update bind9.16 to the latest version from CIQ repositories",
-          "product_ids": [
-            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-          ],
-          "url": "https://github.com/ctrliq/advisories"
-        }
-      ],
-      "scores": [
-        {
-          "cvss_v3": {
-            "attackComplexity": "LOW",
-            "attackVector": "NETWORK",
-            "availabilityImpact": "HIGH",
-            "baseScore": 7.5,
-            "baseSeverity": "HIGH",
-            "confidentialityImpact": "NONE",
-            "integrityImpact": "NONE",
-            "privilegesRequired": "NONE",
-            "scope": "UNCHANGED",
-            "userInteraction": "NONE",
-            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-            "version": "3.1"
-          },
-          "products": [
-            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-          ]
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-19666",
-      "cwe": {
-        "id": "CWE-617",
-        "name": "Reachable Assertion"
-      },
-      "notes": [
-        {
-          "category": "description",
-          "text": "Security vulnerability CVE-2026-19666",
           "title": "Vulnerability Description"
         }
       ],
@@ -1128,6 +1133,80 @@
       ]
     },
     {
+      "cve": "CVE-2026-19666",
+      "cwe": {
+        "id": "CWE-617",
+        "name": "Reachable Assertion"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-19666",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+          "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+          "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update bind9.16 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-11622",
       "cwe": {
         "id": "CWE-400",
@@ -1350,80 +1429,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-80274",
-      "cwe": {
-        "id": "CWE-617",
-        "name": "Reachable Assertion"
-      },
-      "notes": [
-        {
-          "category": "description",
-          "text": "Security vulnerability CVE-2026-80274",
-          "title": "Vulnerability Description"
-        }
-      ],
-      "product_status": {
-        "fixed": [
-          "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-          "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-          "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-        ]
-      },
-      "remediations": [
-        {
-          "category": "vendor_fix",
-          "details": "Update bind9.16 to the latest version from CIQ repositories",
-          "product_ids": [
-            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-          ],
-          "url": "https://github.com/ctrliq/advisories"
-        }
-      ],
-      "scores": [
-        {
-          "cvss_v3": {
-            "attackComplexity": "LOW",
-            "attackVector": "NETWORK",
-            "availabilityImpact": "HIGH",
-            "baseScore": 7.5,
-            "baseSeverity": "HIGH",
-            "confidentialityImpact": "NONE",
-            "integrityImpact": "NONE",
-            "privilegesRequired": "NONE",
-            "scope": "UNCHANGED",
-            "userInteraction": "NONE",
-            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-            "version": "3.1"
-          },
-          "products": [
-            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-          ]
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-94300",
       "cwe": {
         "id": "CWE-366",
@@ -1481,80 +1486,6 @@
             "scope": "UNCHANGED",
             "userInteraction": "NONE",
             "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-            "version": "3.1"
-          },
-          "products": [
-            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-          ]
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-19667",
-      "cwe": {
-        "id": "CWE-190",
-        "name": "Integer Overflow or Wraparound"
-      },
-      "notes": [
-        {
-          "category": "description",
-          "text": "Security vulnerability CVE-2026-19667",
-          "title": "Vulnerability Description"
-        }
-      ],
-      "product_status": {
-        "fixed": [
-          "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-          "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-          "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-          "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-        ]
-      },
-      "remediations": [
-        {
-          "category": "vendor_fix",
-          "details": "Update bind9.16 to the latest version from CIQ repositories",
-          "product_ids": [
-            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
-            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
-            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
-          ],
-          "url": "https://github.com/ctrliq/advisories"
-        }
-      ],
-      "scores": [
-        {
-          "cvss_v3": {
-            "attackComplexity": "LOW",
-            "attackVector": "NETWORK",
-            "availabilityImpact": "HIGH",
-            "baseScore": 7.5,
-            "baseSeverity": "HIGH",
-            "confidentialityImpact": "NONE",
-            "integrityImpact": "NONE",
-            "privilegesRequired": "NONE",
-            "scope": "UNCHANGED",
-            "userInteraction": "NONE",
-            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
             "version": "3.1"
           },
           "products": [
@@ -1729,6 +1660,80 @@
         {
           "category": "description",
           "text": "Security vulnerability CVE-2026-97313",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+          "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+          "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+          "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update bind9.16 to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-8.6:bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-chroot-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-devel-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-dnssec-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-doc-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-libs-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:bind9.16-license-32:9.16.23-0.22.1.el8_6_ciq.21.noarch",
+            "lts-8.6:bind9.16-utils-32:9.16.23-0.22.1.el8_6_ciq.21.x86_64",
+            "lts-8.6:python3-bind9.16-32:9.16.23-0.22.1.el8_6_ciq.21.noarch"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-80274",
+      "cwe": {
+        "id": "CWE-617",
+        "name": "Reachable Assertion"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-80274",
           "title": "Vulnerability Description"
         }
       ],
