@@ -1,0 +1,3574 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "High"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Copyright (c) CIQ, Inc. Advisory content is derived from Red Hat advisories (https://access.redhat.com/errata/), (C) Red Hat, Inc., used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); modified by CIQ.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "notes": [
+      {
+        "category": "summary",
+        "text": "CIQ security update for gcc",
+        "title": "Summary"
+      },
+      {
+        "category": "description",
+        "text": "This advisory aggregates security fixes for the gcc SRPM in CIQ LTS 9.6. It addresses 8 CVEs: CVE-2026-114691, CVE-2022-27943, CVE-2021-46195, CVE-2026-95619, CVE-2026-114690, and 3 more.",
+        "title": "Description"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to the original copyright holder(s) and provide a link to the original.",
+        "title": "Terms of Use"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "issuing_authority": "Ctrl IQ, Inc Security Team",
+      "name": "Ctrl IQ, Inc",
+      "namespace": "https://www.ciq.com"
+    },
+    "references": [
+      {
+        "category": "external",
+        "summary": "CIQ Security Advisories",
+        "url": "https://github.com/ctrliq/advisories"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-114691",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-114691.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2022-27943",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2022/cve-2022-27943.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2021-46195",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2021/cve-2021-46195.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-95619",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-95619.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-114690",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-114690.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-115456",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-115456.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-102010",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-102010.json"
+      },
+      {
+        "category": "external",
+        "summary": "VEX document for CVE-2026-125709",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/vex/cve/2026/cve-2026-125709.json"
+      },
+      {
+        "category": "self",
+        "summary": "Canonical URL for this CSAF document",
+        "url": "https://github.com/ctrliq/advisories/blob/main/csaf/advisories/ciq/2027/ciqsa-2027_0005.json"
+      }
+    ],
+    "title": "gcc security update for CIQ LTS 9.6",
+    "tracking": {
+      "current_release_date": "2027-01-01T07:05:21.986537+00:00",
+      "generator": {
+        "date": "2027-01-01T07:05:21.986537+00:00",
+        "engine": {
+          "name": "CIQ Errata Management CSAF Generator",
+          "version": "2.0.3"
+        }
+      },
+      "id": "CIQSA-2027:0005",
+      "initial_release_date": "2027-01-01T07:05:21.986537+00:00",
+      "revision_history": [
+        {
+          "date": "2027-01-01T07:05:21.986537+00:00",
+          "number": "1.0.0",
+          "summary": "Initial release - 8 CVEs fixed"
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "CIQ LTS 9.6",
+                "product": {
+                  "name": "CIQ LTS 9.6",
+                  "product_id": "lts-9.6",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:o:ciq:rocky_linux_from_ciq:9.6:*:*:*:*:*:*:lts"
+                  }
+                }
+              }
+            ],
+            "category": "product_family",
+            "name": "CIQ LTS"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libatomic@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgcc@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libasan@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/cpp@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-c%2B%2B@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-gfortran@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-plugin-annobin@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-plugin-devel@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgccjit@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgccjit-devel@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgfortran@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgfortran-static@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgomp@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libitm@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libitm-devel@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/liblsan@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B-devel@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B-docs@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B-static@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libtsan@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                "product": {
+                  "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_id": "libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libubsan@11.5.0-5.1.el9_6_ciq?arch=aarch64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "aarch64"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgccjit@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgccjit-devel@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-plugin-devel@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libasan@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libatomic@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgcc@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B-static@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libubsan@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgfortran@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgfortran-static@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgomp@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libitm@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libitm-devel@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libquadmath@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libquadmath-devel@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libquadmath-static@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                "product": {
+                  "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_id": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B-devel@11.5.0-5.1.el9_6_ciq?arch=i686"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "i686"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-gfortran@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-offload-nvptx@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgcc@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgccjit@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-plugin-annobin@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-plugin-devel@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libasan@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libatomic@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/cpp@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/gcc-c%2B%2B@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libtsan@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libubsan@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgccjit-devel@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgfortran@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgfortran-static@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgomp@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libgomp-offload-nvptx@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libitm@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libitm-devel@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/liblsan@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libquadmath@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libquadmath-devel@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libquadmath-static@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B-devel@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B-docs@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                "product": {
+                  "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_id": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+                  "product_identification_helper": {
+                    "purl": "pkg:rpm/ciq/libstdc%2B%2B-static@11.5.0-5.1.el9_6_ciq?arch=x86_64"
+                  }
+                }
+              }
+            ],
+            "category": "architecture",
+            "name": "x86_64"
+          }
+        ],
+        "category": "vendor",
+        "name": "CIQ"
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libasan-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libasan-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgcc-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "cpp-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libasan-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "cpp-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libitm-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libitm-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libquadmath-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686"
+        },
+        "product_reference": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64"
+        },
+        "product_reference": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libitm-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64 as a component of CIQ LTS 9.6",
+          "product_id": "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        },
+        "product_reference": "libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+        "relates_to_product_reference": "lts-9.6"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-114691",
+      "cwe": {
+        "id": "CWE-190",
+        "name": "Integer Overflow or Wraparound"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-114691",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gcc to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 5.9,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2022-27943",
+      "cwe": {
+        "id": "CWE-400",
+        "name": "Uncontrolled Resource Consumption"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2022-27943",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gcc to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "HIGH",
+            "baseScore": 5.5,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "REQUIRED",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2021-46195",
+      "cwe": {
+        "id": "CWE-674",
+        "name": "Uncontrolled Recursion"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2021-46195",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gcc to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "LOW",
+            "baseScore": 3.3,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "REQUIRED",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-95619",
+      "cwe": {
+        "id": "CWE-190",
+        "name": "Integer Overflow or Wraparound"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-95619",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gcc to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.7,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "HIGH",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-114690",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-114690",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gcc to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "LOCAL",
+            "availabilityImpact": "HIGH",
+            "baseScore": 6.2,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-115456",
+      "cwe": {
+        "id": "CWE-125",
+        "name": "Out-of-bounds Read"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-115456",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gcc to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "LOW",
+            "baseScore": 3.7,
+            "baseSeverity": "LOW",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-102010",
+      "cwe": {
+        "id": "CWE-825",
+        "name": "Expired Pointer Dereference"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-102010",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gcc to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "HIGH",
+            "baseScore": 7.0,
+            "baseSeverity": "HIGH",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-125709",
+      "cwe": {
+        "id": "CWE-787",
+        "name": "Out-of-bounds Write"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "Security vulnerability CVE-2026-125709",
+          "title": "Vulnerability Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+          "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+          "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Update gcc to the latest version from CIQ repositories",
+          "product_ids": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ],
+          "url": "https://github.com/ctrliq/advisories"
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "HIGH",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "LOW",
+            "baseScore": 4.2,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "NONE",
+            "scope": "UNCHANGED",
+            "userInteraction": "REQUIRED",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L",
+            "version": "3.1"
+          },
+          "products": [
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libatomic-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgcc-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libasan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:cpp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-c++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-gfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-annobin-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:gcc-plugin-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libgomp-offload-nvptx-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libquadmath-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.i686",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.x86_64",
+            "lts-9.6:libgccjit-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgccjit-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgfortran-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libgomp-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libitm-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:liblsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-devel-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-docs-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libstdc++-static-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libtsan-0:11.5.0-5.1.el9_6_ciq.aarch64",
+            "lts-9.6:libubsan-0:11.5.0-5.1.el9_6_ciq.aarch64"
+          ]
+        }
+      ]
+    }
+  ]
+}
